@@ -2,7 +2,7 @@ import { Recipe } from "./types";
 
 const STORAGE_KEY = "recipes";
 const VERSION_KEY = "recipes_preset_version";
-const PRESET_VERSION = 2;
+const PRESET_VERSION = 3;
 
 export function initRecipes(presetData: Recipe[]): void {
   if (typeof window === "undefined") return;

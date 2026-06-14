@@ -8,7 +8,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 3,
     description:
       "色泽红亮、肥而不腻的经典红烧肉，入口即化，是一道老少皆宜的家常美味。",
-    imageUrl: "https://images.unsplash.com/photo-1605704922285-e82455dba38b?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/hongshaorou.png",
     ingredients: [
       { name: "五花肉", amount: "500g" },
       { name: "冰糖", amount: "30g" },
@@ -38,7 +38,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 3,
     description:
       "麻辣鲜香、酸甜可口的宫保鸡丁，花生酥脆，鸡丁滑嫩，经典川菜代表作。",
-    imageUrl: "https://images.unsplash.com/photo-1568360987818-833c9383a326?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/gongbaojiding.png",
     ingredients: [
       { name: "鸡胸肉", amount: "300g" },
       { name: "花生米", amount: "50g" },
@@ -72,7 +72,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 3,
     description:
       "酸甜微辣、咸鲜下饭的鱼香肉丝，不需要鱼却有鱼香味，川菜中的经典之作。",
-    imageUrl: "https://images.unsplash.com/photo-1524826004883-a46631b3e353?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/yuxiangrousi.png",
     ingredients: [
       { name: "猪里脊肉", amount: "250g" },
       { name: "木耳", amount: "50g" },
@@ -105,7 +105,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 2,
     description:
       "麻辣鲜香、嫩滑爽口的麻婆豆腐，下饭神器，川菜入门必学的一道菜。",
-    imageUrl: "https://images.unsplash.com/photo-1660883495709-125336a5462f?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/mapodoufu.png",
     ingredients: [
       { name: "嫩豆腐", amount: "1块" },
       { name: "猪肉末", amount: "100g" },
@@ -135,7 +135,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 1,
     description:
       "酸甜开胃、营养丰富的国民家常菜，几乎人人都爱，5分钟快手菜。",
-    imageUrl: "https://images.unsplash.com/photo-1769065647078-f067eb768035?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/xihongshichaodan.png",
     ingredients: [
       { name: "西红柿", amount: "2个" },
       { name: "鸡蛋", amount: "3个" },
@@ -161,7 +161,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 3,
     description:
       "酸甜适口、色泽诱人的糖醋排骨，外焦里嫩，宴客必备硬菜。",
-    imageUrl: "https://images.unsplash.com/photo-1445979323117-80453f573b71?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/tangcupaigu.png",
     ingredients: [
       { name: "猪小排", amount: "500g" },
       { name: "白糖", amount: "3汤匙" },
@@ -190,7 +190,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 2,
     description:
       "鲜嫩爽滑、原汁原味的清蒸鲈鱼，粤菜经典，保留食材最本真的鲜美。",
-    imageUrl: "https://images.unsplash.com/photo-1597490101653-8db754021a89?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/qingzhengluyu.png",
     ingredients: [
       { name: "鲈鱼", amount: "1条（约500g）" },
       { name: "葱", amount: "3根" },
@@ -218,7 +218,7 @@ export const PRESET_RECIPES: Recipe[] = [
     difficulty: 1,
     description:
       "酸辣爽脆、简单快手的酸辣土豆丝，最家常的下饭菜，10分钟搞定。",
-    imageUrl: "https://images.unsplash.com/photo-1776857215448-ebebd8ebb35e?w=800&h=600&fit=crop",
+    imageUrl: "menu-images/suanlatudousi.png",
     ingredients: [
       { name: "土豆", amount: "2个" },
       { name: "干辣椒", amount: "5个" },
